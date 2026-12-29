@@ -12,7 +12,7 @@ console.log(b)
 
 {
     const c = 11111
+    console.log(c)
 }
-console.log(c)
 
 // const and let is blocked scoped
